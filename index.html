@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zeenaf AI · Coming soon</title>
+<meta name="description" content="Zeenaf AI: general intelligence, built for real work. Coming soon.">
+<link rel="canonical" href="https://zeenaf.com/">
+<meta name="theme-color" content="#0b2b27">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zeenaf.com/">
+<meta property="og:title" content="Zeenaf AI · Coming soon">
+<meta property="og:description" content="General intelligence, built for real work.">
+<meta property="og:image" content="https://zeenaf.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Zeenaf","url":"https://zeenaf.com/","logo":"https://zeenaf.com/icon-512.png","email":"zeenaf.tech@gmail.com","sameAs":["https://tech.zeenaf.com/","https://web.zeenaf.com/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b2b27;--ink:#ffffff;--mute:#b8d6cf;--dim:#7fb3a8;--mint:#3ddc97;--coral:#ff6b4a;--line:#ffffff1f}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;display:flex;flex-direction:column;min-height:100vh;overflow-x:clip}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(40% 35% at 70% 30%,#1a5e5333,transparent 70%),radial-gradient(30% 30% at 25% 75%,#3ddc9714,transparent 70%)}
+.grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(60% 60% at 50% 45%,#000 0%,transparent 75%);opacity:.35}
+main{flex:1;display:grid;place-items:center;padding:48px max(5vw,20px)}
+.hero{max-width:760px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.mark{width:clamp(96px,16vw,140px);height:auto;margin-bottom:28px;filter:drop-shadow(0 24px 40px #00000066)}
+.mark .line{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 2.2s .2s cubic-bezier(.6,.1,.2,1) forwards}
+.mark .dot{opacity:0;transform-origin:42.8px 27px;animation:pop .5s 2.2s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}70%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:scale(1)}}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid #3ddc9755;background:#3ddc9712;color:var(--mint);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 #3ddc97aa;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #3ddc9700}100%{box-shadow:0 0 0 0 #3ddc9700}}
+h1{font-size:clamp(44px,8vw,84px);line-height:1.02;font-weight:800;letter-spacing:-.035em;margin:22px 0 0;text-wrap:balance}
+h1 span{color:var(--mint)}
+.sub{font-size:clamp(19px,2.4vw,24px);color:var(--mute);margin:20px 0 0;text-wrap:balance}
+.sub b{color:var(--ink);font-weight:700}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+.links a{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#ffffff08;border-radius:16px;padding:14px 20px;min-width:240px;transition:border-color .2s,background .2s,transform .2s}
+.links a:hover{border-color:#3ddc9788;background:#3ddc9712;transform:translateY(-2px)}
+.links small{color:var(--dim);font-size:13px;font-weight:500}
+.links b{font-size:16px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+footer{padding:24px max(5vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--dim)}
+footer a{color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.mark .line{animation:none;stroke-dashoffset:0}.mark .dot{animation:none;opacity:1}.tag i{animation:none}.links a{transition:none}}
+</style>
+</head>
+<body>
+<div class="grid" aria-hidden="true"></div>
+<main>
+  <div class="hero">
+    <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="Zeenaf logo">
+      <rect width="48" height="48" rx="12" fill="#14524b"/>
+      <path class="line" fill="none" stroke="#3ddc97" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.75 0)" d="M8 14.5H21L8.5 33.5C14 33.5 19.5 33.8 22.6 31.2C24.4 29.6 24.6 26.4 24.6 22.5V21.5C24.6 17 27.6 14 31.4 14C35.4 14 38.2 16.8 38.2 21.2V29.5C38.2 33 40.2 35 43.5 34"/>
+      <circle class="dot" cx="42.8" cy="27" r="2.2" fill="#ff6b4a"/>
+    </svg>
+    <span class="tag"><i></i>Zeenaf AI · Coming soon</span>
+    <h1>General intelligence,<br><span>built for real work.</span></h1>
+    <p class="sub">We're building <b>Zeenaf AI</b>. Something intelligent is on its way.</p>
+    <nav class="links" aria-label="Zeenaf companies">
+      <a href="https://tech.zeenaf.com/"><small>Engineering for businesses</small><b>Zeenaf Tech Solutions →</b></a>
+      <a href="https://web.zeenaf.com/"><small>Websites for small businesses</small><b>Zeenaf Web →</b></a>
+    </nav>
+  </div>
+</main>
+<footer>
+  <span>© 2026 Zeenaf</span>
+  <a href="mailto:zeenaf.tech@gmail.com">zeenaf.tech@gmail.com</a>
+</footer>
+</body>
+</html>
